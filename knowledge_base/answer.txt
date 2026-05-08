@@ -1,0 +1,155 @@
+第1关
+demo:
+
+tensor([1, 2, 3])
+
+challenge:
+
+import torch
+tensor = torch.tensor([[1, 2], [3, 4]])
+print(tensor)
+
+
+第2关
+demo:
+
+torch.float32
+
+challenge:
+
+import torch
+tensor = torch.tensor([5, 6, 7], dtype=torch.int32)
+print(tensor.dtype)
+
+
+第3关
+demo:
+
+torch.Size([2, 3])
+
+challenge:
+
+import torch
+tensor = torch.ones(3, 3)
+print(tensor)
+print(tensor.shape)
+
+
+第4关
+demo:
+
+tensor([20, 30, 40])
+
+challenge:
+
+import torch
+t = torch.tensor([10, 20, 30, 40, 50])
+last_element = t[-1]
+print(last_element)
+
+
+第5关
+demo:
+
+tensor([1, 2, 3])
+
+challenge:
+
+import torch
+t = torch.tensor([[1,2,3], [4,5,6], [7,8,9]])
+middle_element = t[1, 1]
+print(middle_element)
+
+第6关
+demo:
+
+tensor([[1, 2, 3],
+        [4, 5, 6]])
+
+challenge:
+
+import torch
+t = torch.tensor([1, 2, 3, 4, 5, 6])
+print(t.reshape(3, 2))
+
+第7关
+demo:
+
+tensor([[1., 1.],
+        [1., 1.],
+        [1., 1.],
+        [1., 1.]])
+
+challenge:
+
+import torch
+a = torch.tensor([[1], [2]])
+b = torch.tensor([[3], [4]])
+result = torch.cat([a, b], dim=1)
+print(result)
+
+
+第8关
+demo:
+
+tensor([[1., 2., 3.],
+        [1., 2., 3.],
+        [1., 2., 3.]])
+
+challenge:
+
+import torch
+zero_tensor = torch.zeros(2, 2)
+one_d_tensor = torch.tensor([10, 20])
+result = zero_tensor + one_d_tensor
+print(result)
+
+第9关
+demo:
+
+tensor(2.5000)
+
+challenge:
+
+import torch
+t = torch.tensor([1.0, 2.0, 3.0, 4.0])
+total = t.sum()
+print(total)
+
+第10关
+demo:
+
+tensor([[11]])
+
+challenge:
+
+import torch
+A = torch.ones(2, 3)
+B = torch.ones(3, 2)
+result = torch.matmul(A, B)
+print(result)
+
+第11关
+demo:
+
+cpu
+
+challenge:
+
+import torch
+t = torch.tensor([1, 2, 3])
+t_cuda = t.to("cuda")
+print(t_cuda)
+
+第12关
+demo:
+
+tensor([4.])
+
+challenge:
+
+import torch
+w = torch.tensor([3.0], requires_grad=True)
+z = 5 * w
+z.backward()
+print(w.grad)
